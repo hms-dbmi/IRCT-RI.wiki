@@ -38,7 +38,7 @@ The SciDB Resource Interface executes clauses in the following order.
 
 ###### Fields
 | Name | Path | Description | Required | Types | Supported Values |
-|------|------|-------------|----------|-------|--|
+|------|------|-------------|----------|-------|------------------|
 | Right | RIGHT | Right Query | True | SUBQUERY | NA |
 | Dimensions | DIMENSIONS | Dimensions | True | DIMENSION, Array | NA |
 | Left Alias | LEFT_ALIAS | Left Alias | False | String | NA |
