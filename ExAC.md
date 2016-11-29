@@ -8,7 +8,7 @@ As part of the NIH BD2K PIC-SURE Center of Excellence http://www.pic-sure.org th
 You can learn more here: http://exac.hms.harvard.edu/
 
 ## Installation
-1. Run the latest version of the ExAC setup.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-RI/blob/master/src/main/resources/ExAC%20setup.sql).
+1. Download the latest version of the ExAC setup.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-RI/blob/master/src/main/resources/ExAC%20setup.sql).
 
 2. Edit the following script parameters:
   * {{exacresourcename.msg}} - The name of ExAC Service (e.g. HMS ExAC)

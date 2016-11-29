@@ -4,7 +4,7 @@
 
 
 ## Installation
-1. Run the latest version of the ExAC setup.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-RI/blob/master/src/main/resources/i2b2%20tranSMART%20setup.sql).
+1. Download the latest version of the ExAC setup.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-RI/blob/master/src/main/resources/i2b2%20tranSMART%20setup.sql).
 
 2. Edit the following script parameters:
   * {{transmartresourcename}} - The name of i2b2/tranSMART Service (e.g. Local i2b2/TM)
