@@ -1,7 +1,7 @@
 # ExAC Resource Interface
 
 ## Introduction
-The Exome Aggregation Consortium (ExAC) Browser is a product created at the Broad Institue. It contains genomic information ono ver 60,000 individuals who were sequenced through a variety of projects. You can learn more about this project at the ExAC web site (exac.broadinstitute.org).
+The Exome Aggregation Consortium (ExAC) Browser is a product created at the Broad Institue. It contains genomic information on over 60,000 individuals who were sequenced through a variety of projects. You can learn more about this project at the ExAC web site (exac.broadinstitute.org).
 
 As part of the NIH BD2K PIC-SURE Center of Excellence http://www.pic-sure.org the HMS Department of Biomedical informatics https://dbmi.hms.harvard.edu extended the ExAC application by providing a REST service. These services enable a user to integrate ExAC services into their own tools, querying the variant information and returning the data in an easy to use JSON format.
 
