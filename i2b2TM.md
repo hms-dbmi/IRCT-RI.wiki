@@ -71,3 +71,10 @@
 | To Time | TO_TIME | To Date Start or End | True | NA | START_DATE, END_DATE |
 | To Date | TO_DATE | To Date | True | Date | NA |
 | By Encounter | ENCOUNTER | By Encounter | True | NA | YES, NO |
+
+
+## Select Fields
+| Name | Path | Description | Required | Supported Values |
+|------|------|-------------|----------|------------------|
+| Compact | COMPACT | Compact the wildcard columns down to the parent level | False | TRUE, FALSE |
+| Remove Prepend | REMOVEPREPEND | Removes the prepend of the column names | False | TRUE, FALSE |
