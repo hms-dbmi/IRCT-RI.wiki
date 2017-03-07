@@ -74,7 +74,7 @@
 
 
 ## Select Fields
-| Name | Path | Description | Required | Supported Values |
-|------|------|-------------|----------|------------------|
-| Compact | COMPACT | Compact the wildcard columns down to the parent level | False | TRUE, FALSE |
-| Remove Prepend | REMOVEPREPEND | Removes the prepend of the column names | False | TRUE, FALSE |
+| Name | Path | Description | Required | Types | Supported Values |
+|------|------|-------------|----------|-------|------------------|
+| Compact | COMPACT | Compact the wildcard columns down to the parent level | False | NA | TRUE, FALSE |
+| Remove Prepend | REMOVEPREPEND | Removes the prepend of the column names | False | NA | TRUE, FALSE |
